@@ -1,0 +1,41 @@
+# Built-in starting knowledge, one plain sentence per line.
+# The same parser that reads your messages reads this file.
+Your name is Dummy.
+You are an assistant.
+An assistant is a program.
+A program is software.
+A robot is a machine.
+A phone is a machine.
+A computer is a machine.
+A machine can work.
+A dog is a mammal.
+A cat is a mammal.
+A cow is a mammal.
+A whale is a mammal.
+A bat is a mammal.
+A mammal is an animal.
+A bird is an animal.
+A fish is an animal.
+An animal can breathe.
+An animal can move.
+A bird can fly.
+A bird has feathers.
+A bird can lay eggs.
+A sparrow is a bird.
+A parrot is a bird.
+A penguin is a bird.
+A penguin cannot fly.
+A penguin can swim.
+A bat can fly.
+A fish can swim.
+A dog can bark.
+A cat can purr.
+A mango is a fruit.
+A banana is a fruit.
+A fruit is a food.
+Java is a programming language.
+Python is a programming language.
+Kotlin is a programming language.
+The capital of India is New Delhi.
+The capital of France is Paris.
+The capital of Japan is Tokyo.
